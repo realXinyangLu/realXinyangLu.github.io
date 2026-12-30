@@ -7,7 +7,7 @@ permalink: /publication/2026-DareU
 authors: '<b>Xinyang Lu*</b>, Jiabao Pan*, Rachael Hwee Ling Sim, See-Kiong Ng, Anthony Kum Hoe Tung, Bryan Kian Hsiang Low'
 venue: "ICML, 2026"
 teaser: "/images/teasers/dareu.png"
-paperurl: 'https://arxiv.org/abs/2505.05064'
+paperurl: 'https://arxiv.org/abs/2605.30919'
 bibtexurl: '/files/dareu.bib'
 
 ---
