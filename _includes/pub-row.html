@@ -21,7 +21,7 @@
 
     <div class="publication-links" style="font-size: 0.85em;">
       {% if post.paperurl %}
-        <a href="{{ post.paperurl }}">arXiv</a>
+        <a href="{{ post.paperurl }}">{{ post.paperlabel | default: 'arXiv' | escape }}</a>
       {% endif %}
       
       {% if post.bibtexurl %}
