@@ -7,7 +7,8 @@ permalink: /publication/2026-CureNewton
 authors: 'Nhung Bui*, <b>Xinyang Lu*</b>, Rachael Hwee Ling Sim, See-Kiong Ng, Bryan Kian Hsiang Low'
 venue: "ICLR, 2026"
 teaser: "/images/teasers/newton.png"
-paperurl: 'https://arxiv.org/abs/2406.14507'
+paperurl: 'https://proceedings.iclr.cc/paper_files/paper/2026/hash/1fb4f62b8df5059a41df270a65e9b462-Abstract-Conference.html'
+paperlabel: 'ICLR Proceedings'
 bibtexurl: '/files/curenewton.bib'
 ---
 

@@ -1,13 +1,14 @@
 ---
-title: "WaterDrum: Watermarking for Data-centric Unlearning Metric"
+title: "WaterDrum: Watermark-based Data-centric Unlearning Metric"
 collection: publications
 category: _2026
 date: 2026-01-30
 permalink: /publication/2026-WaterDrum
-authors: '<b>Xinyang Lu*</b>, Xinyuan Niu*, Gregory Kang Ruey Lau*, Bui Thi Cam Nhung, Rachael Hwee Ling Sim, Fanyu Wen, Chuan-Sheng Foo, See-Kiong Ng, Bryan Kian Hsiang Low'
+authors: '<b>Xinyang Lu*</b>, Xinyuan Niu*, Gregory Kang Ruey Lau*, Nhung Bui, Rachael Hwee Ling Sim, John Russell Himawan, Fanyu Wen, Chuan-Sheng Foo, See-Kiong Ng, Bryan Kian Hsiang Low'
 venue: "ICLR, 2026"
 teaser: "/images/teasers/waterdrum.png"
-paperurl: 'https://arxiv.org/abs/2505.05064'
+paperurl: 'https://proceedings.iclr.cc/paper_files/paper/2026/hash/1473b46487e23d38408efac76423ca74-Abstract-Conference.html'
+paperlabel: 'ICLR Proceedings'
 bibtexurl: '/files/waterdrum.bib'
 
 ---

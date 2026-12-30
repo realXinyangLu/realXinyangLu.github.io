@@ -8,6 +8,7 @@ authors: 'Juan Carlos Farah, Basile Spaenlehauer, <b>Xinyang Lu</b>, Sandy Ingra
 venue: "BotSE workshop, 2022" 
 teaser: "/images/teasers/github.png"
 paperurl: 'https://dl.acm.org/doi/abs/10.1145/3528228.3528409'
+paperlabel: 'ACM Digital Library'
 bibtexurl: '/files/github.bib'
 ---
 

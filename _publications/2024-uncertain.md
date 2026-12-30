@@ -1,5 +1,5 @@
 ---
-title: "Can llms express their uncertainty? an empirical evaluation of confidence elicitation in llms"
+title: "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs"
 collection: publications
 category: _2024
 date: 2024-01-30
